@@ -1,5 +1,5 @@
 baseURL = "https://website.viscosinfocard.workers.dev/"
-languageCode = "en-us"
+locale = "en-us"
 title = "My YouTube Website"
 
 [module]
@@ -11,16 +11,30 @@ title = "My YouTube Website"
   defaultTheme = "dark"
   showAuthor = false
 
-[params.homepage]
-  layout = "hero"
-  enableHero = true
+  [params.author]
+    name = "Visco"
+    link = "/"
 
-[[menu.main]]
-  name = "Home"
-  url = "/"
-  weight = 10
+  [params.homepage]
+    layout = "hero"
+    enableHero = true
 
-[[menu.main]]
-  name = "Posts"
-  url = "/posts/"
-  weight = 20
+    [[params.homepage.sections]]
+      title = "Latest Videos"
+      showAmount = 5
+      showMore = true
+      type = "posts"
+
+[menu]
+  [[menu.main]]
+    name = "Home"
+    pageRef = "/"
+    weight = 10
+  [[menu.main]]
+    name = "Posts"
+    pageRef = "/posts/"
+    weight = 20
+  [[menu.main]]
+    name = "About"
+    pageRef = "/about/"
+    weight = 30
