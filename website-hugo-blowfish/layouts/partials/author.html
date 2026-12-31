@@ -1,0 +1,7 @@
+{{- $author := .Site.Params.Author -}}
+{{- with $author -}}
+<aside style="padding:1rem 1.25rem;border-radius:12px;background:rgba(255,255,255,0.05);margin:1.5rem 0;">
+  {{- with .name -}}<h3 style="margin:0 0 .25rem;">{{ . }}</h3>{{- end -}}
+  {{- with .bio -}}<p style="margin:0;opacity:.75;">{{ . }}</p>{{- end -}}
+</aside>
+{{- end -}}
