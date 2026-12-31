@@ -1,0 +1,9 @@
+:root {
+  --color-neutral-50: #ffffff;   /* Pure white text */
+  --color-neutral-900: #151f30;  /* Custom background color */
+}
+
+body {
+  background-color: #151f30 !important;
+  color: #ffffff !important;
+}
