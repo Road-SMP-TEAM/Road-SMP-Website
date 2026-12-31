@@ -64,4 +64,4 @@ Then open http://localhost:1313
 ## License
 
 Code is licensed under the MIT License (see `LICENSE`).
-All videos, images, and other content are © viscowastaken and may not be used without permission.
+All videos, images, and other content are © viscowastaken and may not be used without permission. 
