@@ -13,7 +13,6 @@ title = "My YouTube Website"
   [params.author]
     name = "Visco"
     bio = "YouTube creator sharing my journey, builds, and videos."
-    image = "images/author.png"
     links = [
       { icon = "youtube", href = "https://youtube.com/@yourhandle" },
       { icon = "twitter", href = "https://twitter.com/yourhandle" }
