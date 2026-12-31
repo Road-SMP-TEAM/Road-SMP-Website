@@ -1,8 +1,8 @@
 ---
-title: "Welcome to My YouTube Channel Hub"
+title: "Check out my latest video!"
 date: 2026-12-31
 draft: false
-description: "Welcome to my official website for all my YouTube videos and projects."
+description: "."
 tags: ["youtube", "updates"]
 ---
 
@@ -12,6 +12,6 @@ Check out the latest upload:
 
 [Watch my short!](https://www.youtube.com/shorts/q8rEbbHeMXw)
 
-Welcome to my official website! Here you can find all my latest updates, video announcements, and projects.
+This is how i lost my hardcore world..
 
 Check out my channel and stay tuned for more content!
