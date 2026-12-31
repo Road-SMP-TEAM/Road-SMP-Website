@@ -13,32 +13,17 @@ title = "My YouTube Website"
 [params.author]
   name = "Visco"
   bio = "YouTube creator sharing my journey."
-  image = "images/author.png"
-  links = [
-    { icon = "youtube", href = "https://youtube.com/@yourhandle" },
-    { icon = "twitter", href = "https://twitter.com/yourhandle" }
-  ]
 
 [params.homepage]
   layout = "hero"
   enableHero = true
 
-  [[params.homepage.sections]]
-    title = "Latest Videos"
-    showAmount = 5
-    showMore = true
-    type = "posts"
+[[menu.main]]
+  name = "Home"
+  url = "/"
+  weight = 10
 
-[menu]
-  [[menu.main]]
-    name = "Home"
-    pageRef = "/"
-    weight = 10
-  [[menu.main]]
-    name = "Posts"
-    pageRef = "/posts/"
-    weight = 20
-  [[menu.main]]
-    name = "About"
-    pageRef = "/about/"
-    weight = 30
+[[menu.main]]
+  name = "Posts"
+  url = "/posts/"
+  weight = 20
