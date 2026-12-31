@@ -24,3 +24,32 @@ title = "My YouTube Website"
     name = "About"
     pageRef = "/about/"
     weight = 30
+
+[params.homepage]
+  layout = "hero" # Options: hero, profile, custom
+  enableHero = true
+  
+  # How to show your posts on the homepage
+  [[params.homepage.sections]]
+    title = "Latest Videos"
+    showAmount = 5
+    showMore = true
+    type = "posts"
+
+    [params]
+  colorScheme = "custom" # Use 'custom' to define your own
+
+[params.custom]
+  # Define your hex colors here
+  primary = "#ff3b3b"      # Your brand color
+  background = "#0f172a"   # Dark background
+  text = "#e2e8f0"         # Light text
+
+  [params.author]
+  name = "Visco"
+  bio = "YouTube creator sharing my journey."
+  image = "images/author.png" # Place image in static/images/author.png
+  links = [
+    { icon = "youtube", href = "https://youtube.com/@yourhandle" },
+    { icon = "twitter", href = "https://twitter.com/yourhandle" }
+  ]
