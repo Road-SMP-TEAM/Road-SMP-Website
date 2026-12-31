@@ -2,10 +2,12 @@ baseURL = "https://website.viscosinfocard.workers.dev/"
 languageCode = "en-us"
 title = "My YouTube Website"
 
+# This handles the theme download automatically
 [module]
   [[module.imports]]
     path = "github.com/nunocoracao/blowfish/v2"
 
+# ALL your custom settings go under this ONE [params] section
 [params]
   colorScheme = "blowfish"
   defaultTheme = "dark"
@@ -29,6 +31,7 @@ title = "My YouTube Website"
     showMore = true
     type = "posts"
 
+# These are separate from [params] and must come last
 [menu]
   [[menu.main]]
     name = "Home"
@@ -40,5 +43,7 @@ title = "My YouTube Website"
     weight = 20
   [[menu.main]]
     name = "About"
+    pageRef = "/about/"
+    weight = 30
     pageRef = "/about/"
     weight = 30
