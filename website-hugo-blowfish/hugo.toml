@@ -10,13 +10,13 @@ title = "My YouTube Website"
   colorScheme = "blowfish"
   defaultTheme = "dark"
 
-[params.author]
-  name = "Visco"
-  bio = "YouTube creator sharing my journey."
+  [params.author]
+    name = "Visco"
+    bio = "YouTube creator sharing my journey."
 
-[params.homepage]
-  layout = "hero"
-  enableHero = true
+  [params.homepage]
+    layout = "hero"
+    enableHero = true
 
 [[menu.main]]
   name = "Home"
