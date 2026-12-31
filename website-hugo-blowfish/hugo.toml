@@ -9,6 +9,7 @@ title = "My YouTube Website"
 [params]
   colorScheme = "blowfish"
   defaultTheme = "dark"
+  showAuthor = false
 
 [params.homepage]
   layout = "hero"
