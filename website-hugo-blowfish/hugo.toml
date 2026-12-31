@@ -25,6 +25,12 @@ title = "My YouTube Website"
       showMore = true
       type = "posts"
 
+[params.article]
+  showAuthor = false
+
+[params.list]
+  showAuthor = false
+
 [menu]
   [[menu.main]]
     name = "Home"
