@@ -2,7 +2,6 @@ baseURL = "https://website.viscosinfocard.workers.dev/"
 languageCode = "en-us"
 title = "My YouTube Website"
 
-# This tells Hugo to download the theme automatically
 [module]
   [[module.imports]]
     path = "github.com/nunocoracao/blowfish/v2"
@@ -11,24 +10,24 @@ title = "My YouTube Website"
   colorScheme = "blowfish"
   defaultTheme = "dark"
 
-  [params.author]
-    name = "Visco"
-    bio = "YouTube creator sharing my journey."
-    image = "images/author.png"
-    links = [
-      { icon = "youtube", href = "https://youtube.com/@yourhandle" },
-      { icon = "twitter", href = "https://twitter.com/yourhandle" }
-    ]
+[params.author]
+  name = "Visco"
+  bio = "YouTube creator sharing my journey."
+  image = "images/author.png"
+  links = [
+    { icon = "youtube", href = "https://youtube.com/@yourhandle" },
+    { icon = "twitter", href = "https://twitter.com/yourhandle" }
+  ]
 
-  [params.homepage]
-    layout = "hero"
-    enableHero = true
+[params.homepage]
+  layout = "hero"
+  enableHero = true
 
-    [[params.homepage.sections]]
-      title = "Latest Videos"
-      showAmount = 5
-      showMore = true
-      type = "posts"
+  [[params.homepage.sections]]
+    title = "Latest Videos"
+    showAmount = 5
+    showMore = true
+    type = "posts"
 
 [menu]
   [[menu.main]]
