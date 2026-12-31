@@ -10,7 +10,7 @@ tags: ["youtube", "updates"]
 
 Check out the latest upload:
 
-{{< youtube q8rEbbHeMXw >}}
+[Watch my short](https://www.youtube.com/shorts/q8rEbbHeMXw)
 
 Welcome to my official website! Here you can find all my latest updates, video announcements, and projects.
 
