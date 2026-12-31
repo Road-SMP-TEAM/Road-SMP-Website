@@ -6,6 +6,12 @@ description: "Welcome to my official website for all my YouTube videos and proje
 tags: ["youtube", "updates"]
 ---
 
+# My New Video!
+
+Check out the latest upload:
+
+{{< youtube q8rEbbHeMXw >}}
+
 Welcome to my official website! Here you can find all my latest updates, video announcements, and projects.
 
 Check out my channel and stay tuned for more content!
