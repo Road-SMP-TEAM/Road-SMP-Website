@@ -1,7 +1,6 @@
 baseURL = "https://example.org/"
 languageCode = "en-us"
 title = "My YouTube Website"
-theme = "blowfish"
 
 # This tells Hugo to download the theme automatically
 [module]
