@@ -2,7 +2,7 @@
 
 The source code for my official website, built with [Hugo](https://gohugo.io/) and the [Blowfish](https://blowfish.page/) theme, deployed on Cloudflare Workers.
 
-**Live site:** https://website.viscosinfocard.workers.dev
+**Live site:** https://website.viscosinfocard.workers.dev](https://https.viscosinfocard.workers.dev/
 
 ## Project structure
 
