@@ -1,0 +1,27 @@
+baseURL = "https://example.org/"
+languageCode = "en-us"
+title = "My YouTube Website"
+theme = "blowfish"
+
+[params]
+  colorScheme = "blowfish"
+  defaultTheme = "dark"
+  fuseIndices = ["title", "description", "summary", "content"]
+
+[languages.en]
+  languageName = "English"
+  weight = 1
+
+[menu]
+  [[menu.main]]
+    name = "Home"
+    pageRef = "/"
+    weight = 10
+  [[menu.main]]
+    name = "Posts"
+    pageRef = "/posts/"
+    weight = 20
+  [[menu.main]]
+    name = "About"
+    pageRef = "/about/"
+    weight = 30
