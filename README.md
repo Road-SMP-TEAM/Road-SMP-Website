@@ -61,7 +61,7 @@ All paths are inside `website-hugo-blowfish/`.
 | Video player | `layouts/shortcodes/uploads.html` |
 | About page | `content/about/index.md` |
 
-## How to add a new post (the easy way)
+## How to add a new post
 
 Got a new video to show off? You don’t need to know how to code. You’re just making one file, filling in the blanks and saving it.
 
