@@ -1,3 +1,47 @@
+/* =====================================================
+   VISCO'S SITE CONTROLS
+   HOW TO EDIT:
+   1. Change only the values in the :root block below.
+   2. Keep the ; at the end of each line.
+   3. Commit, wait a few minutes, press Ctrl + F5.
+
+   Colors: "R, G, B" numbers. Palette:
+     Ashes             183, 180, 174
+     Light Charcoal    114, 110, 104
+     Dryad Bark         51,  49,  47
+     Navy               21,  31,  48
+     Existential Angst  10,  10,  10
+   ===================================================== */
+:root {
+  /* FOG colors */
+  --fog-1: 183, 180, 174;   /* left side */
+  --fog-2: 114, 110, 104;   /* right side */
+  --fog-3: 10, 10, 10;      /* bottom */
+
+  /* FOG strength: 0 = invisible, 1 = solid */
+  --fog-1-strength: 0.28;
+  --fog-2-strength: 0.4;
+  --fog-3-strength: 0.8;
+
+  /* FOG speed: smaller = faster */
+  --fog-speed: 18s;
+
+  /* TITLE box */
+  --title-box: 10, 10, 10;
+  --title-box-strength: 0.75;
+  --title-border: 114, 110, 104;
+
+  /* VIDEO cards */
+  --card-color: 51, 49, 47;
+  --card-stripe: 183, 180, 174;
+  --card-roundness: 10px;   /* 0px = sharp corners */
+
+  /* SHOW MORE button */
+  --button-color: 183, 180, 174;
+  --button-text: 10, 10, 10;
+}
+
+/* ===== No need to edit below this line ===== */
 body::before {
   content: "";
   position: fixed;
@@ -5,10 +49,10 @@ body::before {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(circle at 20% 70%, rgba(183, 180, 174, 0.12), transparent 35%),
-    radial-gradient(circle at 80% 30%, rgba(66, 87, 124, 0.35), transparent 35%),
-    radial-gradient(circle at 60% 85%, rgba(10, 10, 10, 0.6), transparent 30%);
-  animation: spirits 18s ease-in-out infinite alternate;
+    radial-gradient(circle at 20% 70%, rgba(var(--fog-1), var(--fog-1-strength)), transparent 35%),
+    radial-gradient(circle at 80% 30%, rgba(var(--fog-2), var(--fog-2-strength)), transparent 35%),
+    radial-gradient(circle at 60% 85%, rgba(var(--fog-3), var(--fog-3-strength)), transparent 35%);
+  animation: spirits var(--fog-speed) ease-in-out infinite alternate;
 }
 
 @keyframes spirits {
@@ -18,4 +62,21 @@ body::before {
 
 @media (prefers-reduced-motion: reduce) {
   body::before { animation: none; }
+}
+
+article div.rounded-2xl {
+  background: rgba(var(--title-box), var(--title-box-strength));
+  border: 2px solid rgb(var(--title-border));
+}
+
+section.space-y-10 > * {
+  background: rgb(var(--card-color));
+  border-left: 5px solid rgb(var(--card-stripe));
+  border-radius: var(--card-roundness);
+  padding: 1rem 1.25rem;
+}
+
+main a > button {
+  background: rgb(var(--button-color)) !important;
+  color: rgb(var(--button-text)) !important;
 }
