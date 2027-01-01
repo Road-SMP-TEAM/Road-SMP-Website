@@ -109,3 +109,43 @@ section.space-y-10 > * {
 section.space-y-10 > * {
   border-left: 5px solid rgb(var(--card-stripe));
 }
+
+/* =====================================================
+   SOCIAL LABELS
+   Change the values in this :root block.
+   ===================================================== */
+:root {
+  --label-size: 12px;        /* text size */
+  --label-color: #B7B4AE;    /* text color */
+  --icon-size: 28px;         /* icon size */
+  --icon-color: #E4E2DE;     /* icon color */
+  --link-spacing: 10px;      /* gap between links */
+}
+
+/* To rename a label, change the text inside the quotes */
+a[href$="@viscoAS"]    { --label: "YouTube"; }
+a[href$="@viscovods"]  { --label: "VODs"; }
+a[aria-label="Twitch"]    { --label: "Twitch"; }
+a[aria-label="Tiktok"]    { --label: "TikTok"; }
+a[aria-label="Instagram"] { --label: "Instagram"; }
+a[aria-label="Discord"]   { --label: "Discord"; }
+a[aria-label="Paypal"]    { --label: "Donate"; }
+a[aria-label="Heart"]     { --label: "Throne"; }
+
+/* ===== No need to edit below this line ===== */
+article a[rel~="me"] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 var(--link-spacing) var(--link-spacing);
+  font-size: var(--icon-size);
+  color: var(--icon-color) !important;
+  text-decoration: none;
+}
+
+article a[rel~="me"]::after {
+  content: var(--label);
+  font-size: var(--label-size);
+  color: var(--label-color);
+  margin-top: 4px;
+}
