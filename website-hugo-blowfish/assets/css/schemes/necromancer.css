@@ -1,0 +1,35 @@
+:root {
+  --color-neutral: 244, 241, 230;
+  --color-neutral-50: 244, 241, 230;
+  --color-neutral-100: 234, 229, 214;
+  --color-neutral-200: 218, 212, 196;
+  --color-neutral-300: 192, 186, 178;
+  --color-neutral-400: 150, 142, 158;
+  --color-neutral-500: 110, 100, 124;
+  --color-neutral-600: 72, 62, 88;
+  --color-neutral-700: 47, 38, 62;
+  --color-neutral-800: 20, 15, 30;
+  --color-neutral-900: 10, 7, 16;
+
+  --color-primary-50: 240, 253, 244;
+  --color-primary-100: 220, 252, 231;
+  --color-primary-200: 187, 247, 208;
+  --color-primary-300: 134, 239, 172;
+  --color-primary-400: 74, 222, 128;
+  --color-primary-500: 34, 197, 94;
+  --color-primary-600: 22, 163, 74;
+  --color-primary-700: 21, 128, 61;
+  --color-primary-800: 22, 101, 52;
+  --color-primary-900: 20, 83, 45;
+
+  --color-secondary-50: 250, 245, 255;
+  --color-secondary-100: 243, 232, 255;
+  --color-secondary-200: 233, 213, 255;
+  --color-secondary-300: 216, 180, 254;
+  --color-secondary-400: 192, 132, 252;
+  --color-secondary-500: 168, 85, 247;
+  --color-secondary-600: 147, 51, 234;
+  --color-secondary-700: 126, 34, 206;
+  --color-secondary-800: 107, 33, 168;
+  --color-secondary-900: 88, 28, 135;
+}
