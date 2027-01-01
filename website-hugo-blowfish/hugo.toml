@@ -28,7 +28,7 @@ title = "Underworld"
 
   [params.homepage]
     layout = "background"
-    homepage = "images/road-smp.png"
+    homepageImage = "images/road-smp.png"
     showRecent = true
     showRecentItems = 5
     showMoreLink = true
