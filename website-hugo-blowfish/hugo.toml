@@ -8,12 +8,13 @@ title = "My YouTube Website"
     path = "github.com/nunocoracao/blowfish/v2"
 
 [params]
-  colorScheme = "blowfish"
+  colorScheme = "necromancer"
   defaultTheme = "dark"
   showAuthor = false
 
   [params.author]
     name = "Visco"
+    headline = "The spirits whispered of your arrival.."
     link = "/"
 
   [params.homepage]
