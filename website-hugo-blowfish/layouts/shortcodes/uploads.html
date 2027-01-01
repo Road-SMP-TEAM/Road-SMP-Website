@@ -1,0 +1,8 @@
+{{/* Use: {{< uploads "YOUR_CHANNEL_ID" >}} */}}
+{{ $list := printf "UU%s" (substr (.Get 0) 2) }}
+<iframe
+  src="https://www.youtube-nocookie.com/embed/videoseries?list={{ $list }}"
+  title="Latest YouTube uploads"
+  style="width:100%; aspect-ratio:16/9; border:0; border-radius:12px;"
+  allow="encrypted-media; picture-in-picture; fullscreen"
+  loading="lazy" allowfullscreen></iframe>
