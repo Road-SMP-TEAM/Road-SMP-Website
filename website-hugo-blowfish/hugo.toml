@@ -45,3 +45,7 @@ title = "My YouTube Website"
     name = "About"
     pageRef = "/about/"
     weight = 30
+  [[menu.main]]
+    name = "Latest Videos"
+    pageRef = "/latest-videos"
+    weight = 25
