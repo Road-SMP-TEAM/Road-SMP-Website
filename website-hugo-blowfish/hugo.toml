@@ -9,29 +9,25 @@ title = "My YouTube Website"
 
 [params]
   colorScheme = "necromancer"
-  defaultTheme = "dark"
-  showAuthor = false
+  defaultAppearance = "dark"
+  mainSections = ["posts"]
 
   [params.author]
     name = "Visco"
     headline = "The spirits whispered of your arrival.."
-    link = "/"
 
   [params.homepage]
     layout = "hero"
-    enableHero = true
+    showRecent = true
+    showRecentItems = 5
+    showMoreLink = true
+    showMoreLinkDest = "/posts/"
 
-    [[params.homepage.sections]]
-      title = "Latest Videos"
-      showAmount = 5
-      showMore = true
-      type = "posts"
+  [params.article]
+    showAuthor = false
 
-[params.article]
-  showAuthor = false
-
-[params.list]
-  showAuthor = false
+  [params.list]
+    showAuthor = false
 
 [menu]
   [[menu.main]]
