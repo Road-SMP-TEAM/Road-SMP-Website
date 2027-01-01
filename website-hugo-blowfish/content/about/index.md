@@ -5,4 +5,4 @@ draft: false
 description: "About my YouTube channel and content."
 ---
 
-Hey! I'm a content creator sharing my journey, builds, and projects on YouTube.
+The spirits whispered of your arrival, my name is Visco a necromancer that brings people back from the dead 𓉸ྀི
