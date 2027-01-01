@@ -1,35 +1,35 @@
 :root {
-  --color-neutral: 244, 241, 230;
-  --color-neutral-50: 244, 241, 230;
-  --color-neutral-100: 234, 229, 214;
-  --color-neutral-200: 218, 212, 196;
-  --color-neutral-300: 192, 186, 178;
-  --color-neutral-400: 150, 142, 158;
-  --color-neutral-500: 110, 100, 124;
-  --color-neutral-600: 72, 62, 88;
-  --color-neutral-700: 47, 38, 62;
-  --color-neutral-800: 20, 15, 30;
-  --color-neutral-900: 10, 7, 16;
+  --color-neutral: 228, 226, 222;
+  --color-neutral-50: 228, 226, 222;
+  --color-neutral-100: 212, 210, 205;
+  --color-neutral-200: 198, 195, 190;
+  --color-neutral-300: 183, 180, 174; /* Ashes */
+  --color-neutral-400: 149, 145, 139;
+  --color-neutral-500: 114, 110, 104; /* Light Charcoal */
+  --color-neutral-600: 82, 79, 75;
+  --color-neutral-700: 51, 49, 47;    /* Dryad Bark */
+  --color-neutral-800: 21, 31, 48;    /* Your navy #151f30 */
+  --color-neutral-900: 10, 10, 10;    /* Existential Angst */
 
-  --color-primary-50: 240, 253, 244;
-  --color-primary-100: 220, 252, 231;
-  --color-primary-200: 187, 247, 208;
-  --color-primary-300: 134, 239, 172;
-  --color-primary-400: 74, 222, 128;
-  --color-primary-500: 34, 197, 94;
-  --color-primary-600: 22, 163, 74;
-  --color-primary-700: 21, 128, 61;
-  --color-primary-800: 22, 101, 52;
-  --color-primary-900: 20, 83, 45;
+  --color-primary-50: 244, 243, 241;
+  --color-primary-100: 228, 226, 222;
+  --color-primary-200: 206, 203, 198;
+  --color-primary-300: 194, 191, 185;
+  --color-primary-400: 183, 180, 174;
+  --color-primary-500: 149, 145, 139;
+  --color-primary-600: 114, 110, 104;
+  --color-primary-700: 82, 79, 75;
+  --color-primary-800: 51, 49, 47;
+  --color-primary-900: 33, 32, 30;
 
-  --color-secondary-50: 250, 245, 255;
-  --color-secondary-100: 243, 232, 255;
-  --color-secondary-200: 233, 213, 255;
-  --color-secondary-300: 216, 180, 254;
-  --color-secondary-400: 192, 132, 252;
-  --color-secondary-500: 168, 85, 247;
-  --color-secondary-600: 147, 51, 234;
-  --color-secondary-700: 126, 34, 206;
-  --color-secondary-800: 107, 33, 168;
-  --color-secondary-900: 88, 28, 135;
+  --color-secondary-50: 238, 241, 246;
+  --color-secondary-100: 214, 221, 233;
+  --color-secondary-200: 176, 189, 212;
+  --color-secondary-300: 133, 151, 184;
+  --color-secondary-400: 94, 115, 153;
+  --color-secondary-500: 66, 87, 124;
+  --color-secondary-600: 48, 66, 98;
+  --color-secondary-700: 33, 48, 74;
+  --color-secondary-800: 21, 31, 48;
+  --color-secondary-900: 12, 18, 29;
 }
