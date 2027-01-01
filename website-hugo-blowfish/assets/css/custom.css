@@ -149,3 +149,24 @@ article a[rel~="me"]::after {
   color: var(--label-color);
   margin-top: 4px;
 }
+
+/* =====================================================
+   TOP-LEFT NAME (does not affect the browser tab)
+   ===================================================== */
+:root {
+  --header-name: "Visco's Crypt";  /* text shown on the page */
+  --header-show: inline-block;     /* inline-block = on, none = off */
+  --header-size: 16px;
+  --header-color: #E4E2DE;
+}
+
+.main-menu > a.text-base {
+  display: var(--header-show);
+  font-size: 0 !important;         /* hides the original text */
+}
+
+.main-menu > a.text-base::after {
+  content: var(--header-name);
+  font-size: var(--header-size);
+  color: var(--header-color);
+}
