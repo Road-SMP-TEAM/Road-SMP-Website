@@ -1,5 +1,5 @@
 # rebuild
-baseURL = "https://website.viscosinfocard.workers.dev/"
+baseURL = "https://road-smp.viscosinfocard.workers.dev/"
 locale = "en-us"
 title = "Underworld"
 
