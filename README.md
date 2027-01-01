@@ -60,7 +60,7 @@ hugo server -D
 ```
 
 Then open http://localhost:1313
- 
+  
 ## License
 
 Code is licensed under the MIT License (see `LICENSE`).
