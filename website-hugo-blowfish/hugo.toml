@@ -15,6 +15,9 @@ title = "My YouTube Website"
   [params.author]
     name = "Visco"
     headline = "The spirits whispered of your arrival.."
+        links = [
+      { youtube = "https://www.youtube.com/@viscoAS" }
+    ]
 
   [params.homepage]
     layout = "hero"
