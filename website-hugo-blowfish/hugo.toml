@@ -1,3 +1,4 @@
+# rebuild
 baseURL = "https://website.viscosinfocard.workers.dev/"
 locale = "en-us"
 title = "My YouTube Website"
