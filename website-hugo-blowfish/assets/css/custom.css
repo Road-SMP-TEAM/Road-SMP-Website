@@ -80,3 +80,32 @@ main a > button {
   background: rgb(var(--button-color)) !important;
   color: rgb(var(--button-text)) !important;
 }
+
+/* =====================================================
+   GLASS EFFECT (title box and video cards)
+   Change the numbers in this :root block.
+   ===================================================== */
+:root {
+  --glass-blur: 14px;        /* bigger = frostier */
+  --glass-tint: 228, 226, 222;  /* glass color (R, G, B) */
+  --glass-strength: 0.07;    /* 0 = clear, 0.3 = milky */
+  --glass-edge: 0.25;        /* how bright the rim is */
+}
+
+article div.rounded-2xl,
+section.space-y-10 > * {
+  background: linear-gradient(
+    135deg,
+    rgba(var(--glass-tint), calc(var(--glass-strength) * 2)),
+    rgba(var(--glass-tint), var(--glass-strength)) 50%
+  );
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  border: 1px solid rgba(var(--glass-tint), var(--glass-edge));
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35),
+              inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+section.space-y-10 > * {
+  border-left: 5px solid rgb(var(--card-stripe));
+}
