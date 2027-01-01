@@ -8,7 +8,7 @@ title = "Underworld"
     path = "github.com/nunocoracao/blowfish/v2"
 
 [params]
-  colorScheme = "necromancer"
+  colorScheme = "road-smp"
   defaultAppearance = "dark"
   mainSections = ["posts"]
 
