@@ -15,8 +15,15 @@ title = "My YouTube Website"
   [params.author]
     name = "Visco"
     headline = "The spirits whispered of your arrival.."
-        links = [
-      { youtube = "https://www.youtube.com/@viscoAS" }
+    links = [
+      { youtube = "https://www.youtube.com/@viscoAS" },
+      { youtube = "https://www.youtube.com/@viscovods" },
+      { twitch = "https://www.twitch.tv/elltheblueaxolotl" },
+      { tiktok = "https://www.tiktok.com/@visco_as" },
+      { instagram = "https://www.instagram.com/visco_as/" },
+      { discord = "https://discord.gg/TCvz2VuZFU" },
+      { paypal = "https://viscosdono.carrd.co/" },
+      { heart = "https://throne.com/viscoas" }
     ]
 
   [params.homepage]
