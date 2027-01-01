@@ -67,7 +67,7 @@ Got a new video to show off? You don’t need to know how to code. You’re just
 
 ### Step 1: Make a new file
 
-1. Open this repository on GitHub.
+1. Open the repository on GitHub.
 2. Click **Add file**, then **Create new file**.
 3. In the filename box at the top, type:
 
