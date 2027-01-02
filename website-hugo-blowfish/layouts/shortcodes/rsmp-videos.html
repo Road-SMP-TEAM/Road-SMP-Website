@@ -8,6 +8,7 @@
       {{ $data := . | transform.Unmarshal }}
       {{ $entries := $data.entry | default slice }}
       {{ if reflect.IsMap $entries }}{{ $entries = slice $entries }}{{ end }}
+      {{ warnf "RSMP check: %s has %d videos in its feed" $url (len $entries) }}
       {{ range $entries }}
         {{ $desc := "" }}
         {{ with .group }}{{ with .description }}{{ $desc = lower (printf "%v" .) }}{{ end }}{{ end }}
@@ -15,9 +16,12 @@
           {{ $videos = $videos | append (dict "id" .videoId "title" .title "date" .published) }}
         {{ end }}
       {{ end }}
+    {{ else }}
+      {{ warnf "RSMP check: nothing returned for %s" $url }}
     {{ end }}
   {{ end }}
 {{ end }}
+{{ warnf "RSMP check: %d videos matched" (len $videos) }}
 
 {{ range sort $videos "date" "desc" }}
   <div style="margin-bottom:2rem">
