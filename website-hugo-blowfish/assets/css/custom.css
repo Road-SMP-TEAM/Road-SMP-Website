@@ -265,8 +265,7 @@ main .max-w-prose {
 main article:has(.origins-grid) {
    
 /* Hide the "no articles" message and its line */
-main p.border-t:has(> em) {
-  display: none;
-}
-  max-width: 1100px !important;
+p.border-t:has(em),
+section:has(> p.border-t > em) {
+  display: none !important;
 }
