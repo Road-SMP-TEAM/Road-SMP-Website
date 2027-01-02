@@ -2,4 +2,4 @@
 title: "Posts"
 ---
 
-{{< rsmp-videos "CHANNEL_ID_1" "CHANNEL_ID_2" >}}
+{{< rsmp-videos "UCbJ5T4PN_5hVUMd8yFVBbCg" "CHANNEL_ID_2" >}}
