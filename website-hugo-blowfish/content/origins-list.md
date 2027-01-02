@@ -5,13 +5,6 @@ showReadingTime: false
 showWordCount: false
 ---
 
----
-title: "Origins List"
-showDate: false
-showReadingTime: false
-showWordCount: false
----
-
 ## The Creations
 
 ### Human
