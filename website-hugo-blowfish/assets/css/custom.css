@@ -262,7 +262,28 @@ main .max-w-prose {
   margin-left: auto;
   margin-right: auto;
 }
-main article:has(.origins-grid) {
+
+/* Hide the "no articles" message and its line */
+p.border-t:has(em),
+section:has(> p.border-t > em) {
+  display: none !important;
+}
+
+/* ===== LIGHT MODE ===== */
+html:not(.dark) {
+  --icon-color: #3D3334;
+  --label-color: #3D3334;
+  --header-color: #3D3334;
+  --fog-1-strength: 0;
+  --fog-2-strength: 0;
+  --fog-3-strength: 0;
+}
+
+/* Lighter white fade so the background shows. 0 = none, 1 = full */
+html:not(.dark) #background-image ~ div {
+  opacity: 0.25;
+}
+
    
 /* Hide the "no articles" message and its line */
 p.border-t:has(em),
