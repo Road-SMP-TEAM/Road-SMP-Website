@@ -1,0 +1,7 @@
+<div class="origin-card">
+  <div class="origin-head">
+    {{ with .Get "image" }}<img src="{{ . | relURL }}" alt="">{{ end }}
+    <h3>{{ .Get "name" }}</h3>
+  </div>
+  {{ .Inner | .Page.RenderString (dict "display" "block") }}
+</div>
