@@ -1,5 +1,5 @@
 ---
-title: "Check out my latest video!"
+title: "Check out our latest videos!"
 showDate: false
 showReadingTime: false
 showWordCount: false
