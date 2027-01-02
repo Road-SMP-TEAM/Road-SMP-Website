@@ -36,6 +36,7 @@ title = "Home"
 
   [params.list]
     showAuthor = false
+    groupByYear = false
 
 [menu]
   [[menu.main]]
