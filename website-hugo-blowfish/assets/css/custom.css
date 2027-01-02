@@ -167,3 +167,6 @@ article a[rel~="me"]::after {
   font-size: var(--header-size);
   color: var(--header-color);
 }
+
+/* Hide the dotted line */
+hr.border-dotted { display: none; }
