@@ -4,6 +4,8 @@ The website for Road SMP, a Minecraft lore SMP.
 
 **Live site:** https://rsmp-portal.officialroadsmp.workers.dev/
 
+**Updates:** [View the changelog](CHANGELOG.md)
+
 ## Built with
 - [Hugo](https://gohugo.io/) 0.165.0 (extended)
 - [Blowfish](https://blowfish.page/) theme v2.106.0
