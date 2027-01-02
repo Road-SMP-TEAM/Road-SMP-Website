@@ -31,3 +31,8 @@
 {{ else }}
   <p>No RSMP videos yet.</p>
 {{ end }}
+
+<style>
+  /* Hide the theme's empty-list message on this page */
+  .border-t:has(em), p:has(> em) { display: none !important; }
+</style>
