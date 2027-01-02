@@ -188,3 +188,21 @@ article h1 {
 
 /* Hide the dotted line */
 hr.border-dotted { display: none; }
+
+/* Phone layout */
+@media (max-width: 640px) {
+  :root {
+    --icon-size: 24px;
+    --label-size: 11px;
+    --link-spacing: 4px;
+  }
+
+  /* Show the whole logo instead of cropping it */
+  img[src*="road-smp"] {
+    object-fit: contain !important;
+    object-position: center !important;
+  }
+
+  article h1 { font-size: 1.5rem; }
+  article h2 { font-size: 1rem; }
+}
