@@ -55,5 +55,5 @@ title = "Hub"
     weight = 30
   [[menu.main]]
     name = "Latest Videos"
-    pageRef = "/latest-videos"
+    pageRef = "/origins-list"
     weight = 25
