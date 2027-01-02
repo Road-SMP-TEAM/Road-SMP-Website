@@ -1,5 +1,5 @@
 # rebuild 3
-baseURL = "https://road-smp-website.officialroadsmp.workers.dev/"
+baseURL = "https://rsmp-portal.officialroadsmp.workers.dev/"
 locale = "en-us"
 title = "Underworld"
 
@@ -13,7 +13,7 @@ title = "Underworld"
   mainSections = ["posts"]
 
   [params.author]
-    name = "Welcome to the Underworld"
+    name = "Welcome to the Rsmp Portal"
     headline = "The spirits whispered of your arrival.."
     links = [
       { youtube = "https://www.youtube.com/@viscoAS" },
