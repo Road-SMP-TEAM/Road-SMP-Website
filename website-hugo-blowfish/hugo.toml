@@ -33,6 +33,9 @@ title = "Home"
 
   [params.article]
     showAuthor = false
+    showDate = false
+    showReadingTime = false
+    showWordCount = false
 
   [params.list]
     showAuthor = false
