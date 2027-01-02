@@ -231,3 +231,21 @@ hr.border-dotted { display: none; }
 .origin-head { display: flex; align-items: center; gap: 0.75rem; }
 .origin-head img { width: 40px; height: 40px; object-fit: contain; margin: 0; }
 .origin-head h3 { margin: 0; }
+
+/* Wider, centered Origins List */
+article:has(.origins-grid) {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+article:has(.origins-grid) .max-w-prose,
+*:has(> .origins-grid) {
+  max-width: 100% !important;
+  width: 100%;
+}
+.origins-grid ~ p {
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  padding: 2.5rem 0;
+  margin-top: 1rem;
+}
