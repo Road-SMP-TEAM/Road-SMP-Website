@@ -269,3 +269,12 @@ p.border-t:has(em),
 section:has(> p.border-t > em) {
   display: none !important;
 }
+
+html:not(.dark) {
+  --icon-color: #3D3334;
+  --label-color: #3D3334;
+  --header-color: #3D3334;
+  --fog-1-strength: 0;
+  --fog-2-strength: 0;
+  --fog-3-strength: 0;
+}
