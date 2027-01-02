@@ -8,73 +8,59 @@ showPagination: false
 
 ## The Creations
 
-### Human
-
+{{< origins-grid >}}
+{{< origin name="Human" >}}
 Description coming soon.
-
-### Floran
-
+{{< /origin >}}
+{{< origin name="Floran" >}}
 Description coming soon.
-
-### Truffle
-
+{{< /origin >}}
+{{< origin name="Truffle" >}}
 Description coming soon.
-
-### Siren
-
+{{< /origin >}}
+{{< origin name="Siren" >}}
 Description coming soon.
-
-### Kitsune
-
+{{< /origin >}}
+{{< origin name="Kitsune" >}}
 Description coming soon.
-
-### Druid
-
+{{< /origin >}}
+{{< origin name="Druid" >}}
 Description coming soon.
-
-### Djinn
-
+{{< /origin >}}
+{{< origin name="Djinn" >}}
 Description coming soon.
-
-### Inchling
-
+{{< /origin >}}
+{{< origin name="Inchling" >}}
 Description coming soon.
-
-### Piglin
-
+{{< /origin >}}
+{{< origin name="Piglin" >}}
 Description coming soon.
-
-### Phoenix
-
+{{< /origin >}}
+{{< origin name="Phoenix" >}}
 Description coming soon.
-
-### Blazeborn
-
+{{< /origin >}}
+{{< origin name="Blazeborn" >}}
 Description coming soon.
-
-### Phantom
-
+{{< /origin >}}
+{{< origin name="Phantom" >}}
 Description coming soon.
-
-### Valkyrie
-
+{{< /origin >}}
+{{< origin name="Valkyrie" >}}
 Description coming soon.
-
-### Angelic
-
+{{< /origin >}}
+{{< origin name="Angelic" >}}
 Description coming soon.
-
-### Demonic
-
+{{< /origin >}}
+{{< origin name="Demonic" >}}
 Description coming soon.
-
-### Purger
-
+{{< /origin >}}
+{{< origin name="Purger" >}}
 Description coming soon.
-
-### Arachnid
-
+{{< /origin >}}
+{{< origin name="Arachnid" >}}
 Description coming soon.
+{{< /origin >}}
+{{< /origins-grid >}}
 
 ⏁⊑⟟⌇ ☊⍀⟒⏃⏁⎍⍀⟒⌇.. ⏁⊑⟒⊬ ⏃⍀⟒ ⌇⍜ ⟟⋏⏁⟒⍀⟒⌇⏁⟟⋏☌, ⏁⊑⟒⊬ ⌇⟒⟒⋔ ⏁⍜ ⏚⟒ ☍⟟⋏⎅, ⏚⎍⏁ ⏁⊑⟒⊬ ⊑⏃⎐⟒ ⏁⊑⟒⟟⍀ ⎎⌰⏃⍙⌇, ⍙⊑⟟☊⊑ ⟟ ⊑⏃⎐⟒ ⌰⟟⌇⏁⟒⎅ ⟟⋏ ⏁⊑⟟⌇ ⌿⏃☌⟒, ⌿⟒⍀⊑⏃⌿⌇ ⏁⊑⟒⊬ ☊⍜⎍⌰⎅ ⏚⟒... ⟒⌖⌿⌰⍜⟟⏁⟒⎅.
 
