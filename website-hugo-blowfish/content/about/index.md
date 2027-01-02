@@ -6,4 +6,4 @@ showWordCount: false
 showPagination: false
 ---
 
-The spirits whispered of your arrival, my name is Visco a necromancer that brings people back from the dead 𓉸ྀི
+What started as a small project idea by 2 idiots (Rybez and Visco), Rsmp grew into a small community of small creators yearning for making Minecraft lore content on youtube and twitch.
