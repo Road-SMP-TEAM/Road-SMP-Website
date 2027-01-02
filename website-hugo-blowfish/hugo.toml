@@ -1,7 +1,7 @@
 # rebuild 3
 baseURL = "https://rsmp-portal.officialroadsmp.workers.dev/"
 locale = "en-us"
-title = "Hub"
+title = "Home"
 
 [module]
   [[module.imports]]
