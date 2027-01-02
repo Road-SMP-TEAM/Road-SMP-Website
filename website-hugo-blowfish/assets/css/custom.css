@@ -123,14 +123,11 @@ section.space-y-10 > * {
 }
 
 /* To rename a label, change the text inside the quotes */
-a[href$="@viscoAS"]    { --label: "YouTube"; }
-a[href$="@viscovods"]  { --label: "VODs"; }
-a[aria-label="Twitch"]    { --label: "Twitch"; }
-a[aria-label="Tiktok"]    { --label: "TikTok"; }
-a[aria-label="Instagram"] { --label: "Instagram"; }
-a[aria-label="Discord"]   { --label: "Discord"; }
-a[aria-label="Paypal"]    { --label: "Donate"; }
-a[aria-label="Heart"]     { --label: "Throne"; }
+a[href$="@OfficialRoadSMP"] { --label: "YouTube"; }
+a[href*="x.com/"]           { --label: "X"; }
+a[aria-label="Tiktok"]      { --label: "TikTok"; }
+a[aria-label="Instagram"]   { --label: "Instagram"; }
+a[aria-label="Discord"]     { --label: "Discord"; }
 
 /* ===== No need to edit below this line ===== */
 article a[rel~="me"] {
@@ -154,7 +151,7 @@ article a[rel~="me"]::after {
    TOP-LEFT NAME (does not affect the browser tab)
    ===================================================== */
 :root {
-  --header-name: "Visco's Crypt";  /* text shown on the page */
+  --header-name: "RSMP Portal";  /* text shown on the page */
   --header-show: inline-block;     /* inline-block = on, none = off */
   --header-size: 16px;
   --header-color: #E4E2DE;
